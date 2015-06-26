@@ -1,5 +1,3 @@
-# Dogwood Engine Wiki 
-
 * Introduction
 * Building and Running
 * Feature Roadmap
