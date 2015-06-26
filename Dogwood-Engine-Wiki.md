@@ -7,7 +7,7 @@
 * Rendering
 * Input
 * GameObjects
-    * Lifecycle
+    * [Life Cycle](https://github.com/gnleece/Dogwood/wiki/GameObject-Lifecycle)
     * GameComponents
 
 ### Editor
